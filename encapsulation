@@ -1,0 +1,70 @@
+class Stock {                                   
+    private int buyPrice;
+    private int sellPrice;
+    public void setBuyPrice(int buyPrice) {
+        this.buyPrice = buyPrice;
+    }
+    public void setSellPrice(int sellPrice) {
+        this.sellPrice = sellPrice;
+    }
+    public int getProfit() {
+        return sellPrice - buyPrice;
+    }
+}
+----------------------------------------------------
+public class Main {
+    public static void main(String[] args) {
+        Stock s1 = new Stock();
+
+        s1.setBuyPrice(100);
+        s1.setSellPrice(150);
+
+        System.out.println("Profit: " + s1.getProfit());
+    }
+}
+--------------------------------------------------------------
+class CollegeFee {
+    private String studentName;
+    private int tuitionFee;
+    private int busFee;
+    private int hostelFee;
+
+    public void setStudentName(String studentName) {
+        this.studentName = studentName;
+    }
+
+    public void setTuitionFee(int tuitionFee) {
+        this.tuitionFee = tuitionFee;
+    }
+
+    public void setBusFee(int busFee) {
+        this.busFee = busFee;
+    }
+
+    public void setHostelFee(int hostelFee) {
+        this.hostelFee = hostelFee;
+    }
+
+    public int getTotalFee() {
+        return tuitionFee + busFee + hostelFee;
+    }
+
+    public void display() {
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Total Fee: " + getTotalFee());
+    }
+}
+--------------------------------------------------------------
+
+public class Main {
+    public static void main(String[] args) {
+        CollegeFee s1 = new CollegeFee();
+
+        s1.setStudentName("Sneha");
+        s1.setTuitionFee(50000);
+        s1.setBusFee(10000);
+        s1.setHostelFee(20000);
+        s1.display();
+    }
+}
+
